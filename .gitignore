@@ -1,0 +1,39 @@
+# Python cache files
+
+__pycache__/
+*.pyc
+
+# Virtual environments
+venv/
+env/
+.venv/
+
+
+# OS / Editor files
+
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+
+
+# Jupyter
+
+.ipynb_checkpoints/
+
+
+# DATASET (DO NOT UPLOAD)
+data/
+fma_small/
+
+# Training & test scripts
+
+train_ssl.py
+test_*.py
+
+
+# Archives
+
+*.zip
+*.tar
+*.tar.gz
